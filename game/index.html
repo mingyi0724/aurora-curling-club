@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07152e">
+  <link rel="icon" href="data:,">
+  <title>Aurora Curling Club</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; height: 100dvh; display: grid; place-items: center; background: #040c1b; overflow: hidden }
+    canvas { width: min(100vw, 177.777778dvh); height: auto; display: block; user-select: none; touch-action: none }
+  </style>
+</head>
+<body>
+  <canvas id="rink" width="1280" height="720" aria-label="Aurora Curling Club. Enter to start. Aim with the mouse, A or D to curl, hold Space to charge and release to throw. Hold Space again to sweep. M toggles sound."></canvas>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
